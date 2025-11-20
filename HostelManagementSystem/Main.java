@@ -170,56 +170,6 @@ public class Main {
 
 
 
-  /*
-                StudentManagement studentSystem = new StudentManagement();
-                CommandInvoker invoker = new CommandInvoker();
-
-                // Add a student
-                Student student1 = new Student("John Doe", "S001", 20, "john@example.com");
-                Command addStudentCommand = new StudentCommand(studentSystem, student1, StudentCommand.Operation.ADD);
-                invoker.executeCommand(addStudentCommand);
-                studentSystem.viewStudents();
-
-                // Edit student details
-                Student student2 = new Student("Johnathan Doe", "S001", 21, "johnathan@example.com");
-                addStudentCommand = new StudentCommand(studentSystem, student1, StudentCommand.Operation.ADD);
-                invoker.executeCommand(addStudentCommand);
-                studentSystem.viewStudents();
-
-                // Undo edit
-                invoker.undoCommand();
-                studentSystem.viewStudents();
-
-                // Delete student
-                Command deleteStudentCommand = new StudentCommand(studentSystem, "S001", StudentCommand.Operation.DELETE);
-                invoker.executeCommand(deleteStudentCommand);
-                studentSystem.viewStudents();
-
-
-                //Staff Commands Demo
-                StaffManagement staffSystem = new StaffManagement();
-                //Add Staff
-                Staff staff1 = new Staff("Alice Smith", "ST001", "Warden", "alice@example.com");
-                Command addStaffCommand = new StaffCommand(staffSystem, staff1, StaffCommand.Operation.ADD);
-                invoker.executeCommand(addStaffCommand);
-                staffSystem.viewStaff();
-
-                //DELETE STAFF
-                Command removeStaffCommand = new StaffCommand(staffSystem, "ST001", StaffCommand.Operation.DELETE);
-                invoker.executeCommand(removeStaffCommand);
-                staffSystem.viewStaff();
-
-                 */
-
-                /*
-                RoomManagement roomManager = new RoomManagement();
-                ComplaintManagement complaintManager = new ComplaintManagement();
-                HostelVisitor reportVisitor = new ReportVisitor();
-                roomManager.addRoom(new Room("R101", "Occupied","S001"));
-                roomManager.addRoom(new Room("R102", "Unoccupied",null));
-                complaintManager.logComplaint(new Complaint("C001", "Pending", "Leaking faucet in Room 101."));
-                complaintManager.logComplaint(new Complaint("C002", "Resolved", "Heating issue in Room 102 fixed."));
-                roomManager.generateReport(reportVisitor);
-                complaintManager.generateComplaintReport(reportVisitor);
-                */
+ 
+              
 
